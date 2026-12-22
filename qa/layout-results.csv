@@ -1,0 +1,421 @@
+Role,Route,Width (px),Heading,Overflow (px),Clipped controls,Under 24px,Broken images,Missing control labels
+Public,index,320,Find your next market stall.,0,0,0,0,0
+Public,index,360,Find your next market stall.,0,0,0,0,0
+Public,index,390,Find your next market stall.,0,0,0,0,0
+Public,index,430,Find your next market stall.,0,0,0,0,0
+Public,index,740,Find your next market stall.,0,0,0,0,0
+Public,index,768,Find your next market stall.,0,0,0,0,0
+Public,index,820,Find your next market stall.,0,0,0,0,0
+Public,index,1024,Find your next market stall.,0,0,0,0,0
+Public,index,1280,Find your next market stall.,0,0,0,0,0
+Public,index,1440,Find your next market stall.,0,0,0,0,0
+Public,account,320,Welcome back,0,0,0,0,0
+Public,account,360,Welcome back,0,0,0,0,0
+Public,account,390,Welcome back,0,0,0,0,0
+Public,account,430,Welcome back,0,0,0,0,0
+Public,account,740,Welcome back,0,0,0,0,0
+Public,account,768,Welcome back,0,0,0,0,0
+Public,account,820,Welcome back,0,0,0,0,0
+Public,account,1024,Welcome back,0,0,0,0,0
+Public,account,1280,Welcome back,0,0,0,0,0
+Public,account,1440,Welcome back,0,0,0,0,0
+Public,account#register,320,Choose your role,0,0,0,0,0
+Public,account#register,360,Choose your role,0,0,0,0,0
+Public,account#register,390,Choose your role,0,0,0,0,0
+Public,account#register,430,Choose your role,0,0,0,0,0
+Public,account#register,740,Choose your role,0,0,0,0,0
+Public,account#register,768,Choose your role,0,0,0,0,0
+Public,account#register,820,Choose your role,0,0,0,0,0
+Public,account#register,1024,Choose your role,0,0,0,0,0
+Public,account#register,1280,Choose your role,0,0,0,0,0
+Public,account#register,1440,Choose your role,0,0,0,0,0
+Public,account#vendor,320,Vendor registration,0,0,0,0,0
+Public,account#vendor,360,Vendor registration,0,0,0,0,0
+Public,account#vendor,390,Vendor registration,0,0,0,0,0
+Public,account#vendor,430,Vendor registration,0,0,0,0,0
+Public,account#vendor,740,Vendor registration,0,0,0,0,0
+Public,account#vendor,768,Vendor registration,0,0,0,0,0
+Public,account#vendor,820,Vendor registration,0,0,0,0,0
+Public,account#vendor,1024,Vendor registration,0,0,0,0,0
+Public,account#vendor,1280,Vendor registration,0,0,0,0,0
+Public,account#vendor,1440,Vendor registration,0,0,0,0,0
+Public,account#organiser,320,Organiser registration,0,0,0,0,0
+Public,account#organiser,360,Organiser registration,0,0,0,0,0
+Public,account#organiser,390,Organiser registration,0,0,0,0,0
+Public,account#organiser,430,Organiser registration,0,0,0,0,0
+Public,account#organiser,740,Organiser registration,0,0,0,0,0
+Public,account#organiser,768,Organiser registration,0,0,0,0,0
+Public,account#organiser,820,Organiser registration,0,0,0,0,0
+Public,account#organiser,1024,Organiser registration,0,0,0,0,0
+Public,account#organiser,1280,Organiser registration,0,0,0,0,0
+Public,account#organiser,1440,Organiser registration,0,0,0,0,0
+Public,account#forgot,320,Forgot password?,0,0,0,0,0
+Public,account#forgot,360,Forgot password?,0,0,0,0,0
+Public,account#forgot,390,Forgot password?,0,0,0,0,0
+Public,account#forgot,430,Forgot password?,0,0,0,0,0
+Public,account#forgot,740,Forgot password?,0,0,0,0,0
+Public,account#forgot,768,Forgot password?,0,0,0,0,0
+Public,account#forgot,820,Forgot password?,0,0,0,0,0
+Public,account#forgot,1024,Forgot password?,0,0,0,0,0
+Public,account#forgot,1280,Forgot password?,0,0,0,0,0
+Public,account#forgot,1440,Forgot password?,0,0,0,0,0
+Public,markets,320,Explore markets,0,0,0,0,0
+Public,markets,360,Explore markets,0,0,0,0,0
+Public,markets,390,Explore markets,0,0,0,0,0
+Public,markets,430,Explore markets,0,0,0,0,0
+Public,markets,740,Explore markets,0,0,0,0,0
+Public,markets,768,Explore markets,0,0,0,0,0
+Public,markets,820,Explore markets,0,0,0,0,0
+Public,markets,1024,Explore markets,0,0,0,0,0
+Public,markets,1280,Explore markets,0,0,0,0,0
+Public,markets,1440,Explore markets,0,0,0,0,0
+Public,markets#market-0,320,Riverside Night Market,0,0,0,0,0
+Public,markets#market-0,360,Riverside Night Market,0,0,0,0,0
+Public,markets#market-0,390,Riverside Night Market,0,0,0,0,0
+Public,markets#market-0,430,Riverside Night Market,0,0,0,0,0
+Public,markets#market-0,740,Riverside Night Market,0,0,0,0,0
+Public,markets#market-0,768,Riverside Night Market,0,0,0,0,0
+Public,markets#market-0,820,Riverside Night Market,0,0,0,0,0
+Public,markets#market-0,1024,Riverside Night Market,0,0,0,0,0
+Public,markets#market-0,1280,Riverside Night Market,0,0,0,0,0
+Public,markets#market-0,1440,Riverside Night Market,0,0,0,0,0
+Vendor,vendor,320,"Welcome, Sara",0,0,0,0,0
+Vendor,vendor,360,"Welcome, Sara",0,0,0,0,0
+Vendor,vendor,390,"Welcome, Sara",0,0,0,0,0
+Vendor,vendor,430,"Welcome, Sara",0,0,0,0,0
+Vendor,vendor,740,"Welcome, Sara",0,0,0,0,0
+Vendor,vendor,768,"Welcome, Sara",0,0,0,0,0
+Vendor,vendor,820,"Welcome, Sara",0,0,0,0,0
+Vendor,vendor,1024,"Welcome, Sara",0,0,0,0,0
+Vendor,vendor,1280,"Welcome, Sara",0,0,0,0,0
+Vendor,vendor,1440,"Welcome, Sara",0,0,0,0,0
+Vendor,vendor#profile,320,Vendor profile,0,0,0,0,0
+Vendor,vendor#profile,360,Vendor profile,0,0,0,0,0
+Vendor,vendor#profile,390,Vendor profile,0,0,0,0,0
+Vendor,vendor#profile,430,Vendor profile,0,0,0,0,0
+Vendor,vendor#profile,740,Vendor profile,0,0,0,0,0
+Vendor,vendor#profile,768,Vendor profile,0,0,0,0,0
+Vendor,vendor#profile,820,Vendor profile,0,0,0,0,0
+Vendor,vendor#profile,1024,Vendor profile,0,0,0,0,0
+Vendor,vendor#profile,1280,Vendor profile,0,0,0,0,0
+Vendor,vendor#profile,1440,Vendor profile,0,0,0,0,0
+Vendor,vendor#tracking,320,My applications,0,0,0,0,0
+Vendor,vendor#tracking,360,My applications,0,0,0,0,0
+Vendor,vendor#tracking,390,My applications,0,0,0,0,0
+Vendor,vendor#tracking,430,My applications,0,0,0,0,0
+Vendor,vendor#tracking,740,My applications,0,0,0,0,0
+Vendor,vendor#tracking,768,My applications,0,0,0,0,0
+Vendor,vendor#tracking,820,My applications,0,0,0,0,0
+Vendor,vendor#tracking,1024,My applications,0,0,0,0,0
+Vendor,vendor#tracking,1280,My applications,0,0,0,0,0
+Vendor,vendor#tracking,1440,My applications,0,0,0,0,0
+Vendor,vendor#application-0,320,Riverside Night Market,0,0,0,0,0
+Vendor,vendor#application-0,360,Riverside Night Market,0,0,0,0,0
+Vendor,vendor#application-0,390,Riverside Night Market,0,0,0,0,0
+Vendor,vendor#application-0,430,Riverside Night Market,0,0,0,0,0
+Vendor,vendor#application-0,740,Riverside Night Market,0,0,0,0,0
+Vendor,vendor#application-0,768,Riverside Night Market,0,0,0,0,0
+Vendor,vendor#application-0,820,Riverside Night Market,0,0,0,0,0
+Vendor,vendor#application-0,1024,Riverside Night Market,0,0,0,0,0
+Vendor,vendor#application-0,1280,Riverside Night Market,0,0,0,0,0
+Vendor,vendor#application-0,1440,Riverside Night Market,0,0,0,0,0
+Vendor,vendor#application-1,320,Street Food Festival,0,0,0,0,0
+Vendor,vendor#application-1,360,Street Food Festival,0,0,0,0,0
+Vendor,vendor#application-1,390,Street Food Festival,0,0,0,0,0
+Vendor,vendor#application-1,430,Street Food Festival,0,0,0,0,0
+Vendor,vendor#application-1,740,Street Food Festival,0,0,0,0,0
+Vendor,vendor#application-1,768,Street Food Festival,0,0,0,0,0
+Vendor,vendor#application-1,820,Street Food Festival,0,0,0,0,0
+Vendor,vendor#application-1,1024,Street Food Festival,0,0,0,0,0
+Vendor,vendor#application-1,1280,Street Food Festival,0,0,0,0,0
+Vendor,vendor#application-1,1440,Street Food Festival,0,0,0,0,0
+Vendor,payments#vendor-101,320,Payment receipt,0,0,0,0,0
+Vendor,payments#vendor-101,360,Payment receipt,0,0,0,0,0
+Vendor,payments#vendor-101,390,Payment receipt,0,0,0,0,0
+Vendor,payments#vendor-101,430,Payment receipt,0,0,0,0,0
+Vendor,payments#vendor-101,740,Payment receipt,0,0,0,0,0
+Vendor,payments#vendor-101,768,Payment receipt,0,0,0,0,0
+Vendor,payments#vendor-101,820,Payment receipt,0,0,0,0,0
+Vendor,payments#vendor-101,1024,Payment receipt,0,0,0,0,0
+Vendor,payments#vendor-101,1280,Payment receipt,0,0,0,0,0
+Vendor,payments#vendor-101,1440,Payment receipt,0,0,0,0,0
+Vendor,platform,320,My complaints,0,0,0,0,0
+Vendor,platform,360,My complaints,0,0,0,0,0
+Vendor,platform,390,My complaints,0,0,0,0,0
+Vendor,platform,430,My complaints,0,0,0,0,0
+Vendor,platform,740,My complaints,0,0,0,0,0
+Vendor,platform,768,My complaints,0,0,0,0,0
+Vendor,platform,820,My complaints,0,0,0,0,0
+Vendor,platform,1024,My complaints,0,0,0,0,0
+Vendor,platform,1280,My complaints,0,0,0,0,0
+Vendor,platform,1440,My complaints,0,0,0,0,0
+Vendor,platform#new,320,New complaint,0,0,0,0,0
+Vendor,platform#new,360,New complaint,0,0,0,0,0
+Vendor,platform#new,390,New complaint,0,0,0,0,0
+Vendor,platform#new,430,New complaint,0,0,0,0,0
+Vendor,platform#new,740,New complaint,0,0,0,0,0
+Vendor,platform#new,768,New complaint,0,0,0,0,0
+Vendor,platform#new,820,New complaint,0,0,0,0,0
+Vendor,platform#new,1024,New complaint,0,0,0,0,0
+Vendor,platform#new,1280,New complaint,0,0,0,0,0
+Vendor,platform#new,1440,New complaint,0,0,0,0,0
+Vendor,platform#case-101,320,Complaint details,0,0,0,0,0
+Vendor,platform#case-101,360,Complaint details,0,0,0,0,0
+Vendor,platform#case-101,390,Complaint details,0,0,0,0,0
+Vendor,platform#case-101,430,Complaint details,0,0,0,0,0
+Vendor,platform#case-101,740,Complaint details,0,0,0,0,0
+Vendor,platform#case-101,768,Complaint details,0,0,0,0,0
+Vendor,platform#case-101,820,Complaint details,0,0,0,0,0
+Vendor,platform#case-101,1024,Complaint details,0,0,0,0,0
+Vendor,platform#case-101,1280,Complaint details,0,0,0,0,0
+Vendor,platform#case-101,1440,Complaint details,0,0,0,0,0
+Organiser,organiser,320,Organiser dashboard,0,0,0,0,0
+Organiser,organiser,360,Organiser dashboard,0,0,0,0,0
+Organiser,organiser,390,Organiser dashboard,0,0,0,0,0
+Organiser,organiser,430,Organiser dashboard,0,0,0,0,0
+Organiser,organiser,740,Organiser dashboard,0,0,0,0,0
+Organiser,organiser,768,Organiser dashboard,0,0,0,0,0
+Organiser,organiser,820,Organiser dashboard,0,0,0,0,0
+Organiser,organiser,1024,Organiser dashboard,0,0,0,0,0
+Organiser,organiser,1280,Organiser dashboard,0,0,0,0,0
+Organiser,organiser,1440,Organiser dashboard,0,0,0,0,0
+Organiser,organiser#profile,320,Organiser profile,0,0,0,0,0
+Organiser,organiser#profile,360,Organiser profile,0,0,0,0,0
+Organiser,organiser#profile,390,Organiser profile,0,0,0,0,0
+Organiser,organiser#profile,430,Organiser profile,0,0,0,0,0
+Organiser,organiser#profile,740,Organiser profile,0,0,0,0,0
+Organiser,organiser#profile,768,Organiser profile,0,0,0,0,0
+Organiser,organiser#profile,820,Organiser profile,0,0,0,0,0
+Organiser,organiser#profile,1024,Organiser profile,0,0,0,0,0
+Organiser,organiser#profile,1280,Organiser profile,0,0,0,0,0
+Organiser,organiser#profile,1440,Organiser profile,0,0,0,0,0
+Organiser,organiser#manage,320,My markets,0,0,0,0,0
+Organiser,organiser#manage,360,My markets,0,0,0,0,0
+Organiser,organiser#manage,390,My markets,0,0,0,0,0
+Organiser,organiser#manage,430,My markets,0,0,0,0,0
+Organiser,organiser#manage,740,My markets,0,0,0,0,0
+Organiser,organiser#manage,768,My markets,0,0,0,0,0
+Organiser,organiser#manage,820,My markets,0,0,0,0,0
+Organiser,organiser#manage,1024,My markets,0,0,0,0,0
+Organiser,organiser#manage,1280,My markets,0,0,0,0,0
+Organiser,organiser#manage,1440,My markets,0,0,0,0,0
+Organiser,organiser#create,320,Create market,0,0,0,0,0
+Organiser,organiser#create,360,Create market,0,0,0,0,0
+Organiser,organiser#create,390,Create market,0,0,0,0,0
+Organiser,organiser#create,430,Create market,0,0,0,0,0
+Organiser,organiser#create,740,Create market,0,0,0,0,0
+Organiser,organiser#create,768,Create market,0,0,0,0,0
+Organiser,organiser#create,820,Create market,0,0,0,0,0
+Organiser,organiser#create,1024,Create market,0,0,0,0,0
+Organiser,organiser#create,1280,Create market,0,0,0,0,0
+Organiser,organiser#create,1440,Create market,0,0,0,0,0
+Organiser,organiser#edit-0,320,Edit market,0,0,0,0,0
+Organiser,organiser#edit-0,360,Edit market,0,0,0,0,0
+Organiser,organiser#edit-0,390,Edit market,0,0,0,0,0
+Organiser,organiser#edit-0,430,Edit market,0,0,0,0,0
+Organiser,organiser#edit-0,740,Edit market,0,0,0,0,0
+Organiser,organiser#edit-0,768,Edit market,0,0,0,0,0
+Organiser,organiser#edit-0,820,Edit market,0,0,0,0,0
+Organiser,organiser#edit-0,1024,Edit market,0,0,0,0,0
+Organiser,organiser#edit-0,1280,Edit market,0,0,0,0,0
+Organiser,organiser#edit-0,1440,Edit market,0,0,0,0,0
+Organiser,organiser#layout-0,320,Stall layout,0,0,0,0,0
+Organiser,organiser#layout-0,360,Stall layout,0,0,0,0,0
+Organiser,organiser#layout-0,390,Stall layout,0,0,0,0,0
+Organiser,organiser#layout-0,430,Stall layout,0,0,0,0,0
+Organiser,organiser#layout-0,740,Stall layout,0,0,0,0,0
+Organiser,organiser#layout-0,768,Stall layout,0,0,0,0,0
+Organiser,organiser#layout-0,820,Stall layout,0,0,0,0,0
+Organiser,organiser#layout-0,1024,Stall layout,0,0,0,0,0
+Organiser,organiser#layout-0,1280,Stall layout,0,0,0,0,0
+Organiser,organiser#layout-0,1440,Stall layout,0,0,0,0,0
+Organiser,review,320,Application review,0,0,0,0,0
+Organiser,review,360,Application review,0,0,0,0,0
+Organiser,review,390,Application review,0,0,0,0,0
+Organiser,review,430,Application review,0,0,0,0,0
+Organiser,review,740,Application review,0,0,0,0,0
+Organiser,review,768,Application review,0,0,0,0,0
+Organiser,review,820,Application review,0,0,0,0,0
+Organiser,review,1024,Application review,0,0,0,0,0
+Organiser,review,1280,Application review,0,0,0,0,0
+Organiser,review,1440,Application review,0,0,0,0,0
+Organiser,review#review-102,320,Review application,0,0,0,0,0
+Organiser,review#review-102,360,Review application,0,0,0,0,0
+Organiser,review#review-102,390,Review application,0,0,0,0,0
+Organiser,review#review-102,430,Review application,0,0,0,0,0
+Organiser,review#review-102,740,Review application,0,0,0,0,0
+Organiser,review#review-102,768,Review application,0,0,0,0,0
+Organiser,review#review-102,820,Review application,0,0,0,0,0
+Organiser,review#review-102,1024,Review application,0,0,0,0,0
+Organiser,review#review-102,1280,Review application,0,0,0,0,0
+Organiser,review#review-102,1440,Review application,0,0,0,0,0
+Organiser,review#assign-102,320,Assign a stall,0,0,0,0,0
+Organiser,review#assign-102,360,Assign a stall,0,0,0,0,0
+Organiser,review#assign-102,390,Assign a stall,0,0,0,0,0
+Organiser,review#assign-102,430,Assign a stall,0,0,0,0,0
+Organiser,review#assign-102,740,Assign a stall,0,0,0,0,0
+Organiser,review#assign-102,768,Assign a stall,0,0,0,0,0
+Organiser,review#assign-102,820,Assign a stall,0,0,0,0,0
+Organiser,review#assign-102,1024,Assign a stall,0,0,0,0,0
+Organiser,review#assign-102,1280,Assign a stall,0,0,0,0,0
+Organiser,review#assign-102,1440,Assign a stall,0,0,0,0,0
+Organiser,review#reject-102,320,Reject application,0,0,0,0,0
+Organiser,review#reject-102,360,Reject application,0,0,0,0,0
+Organiser,review#reject-102,390,Reject application,0,0,0,0,0
+Organiser,review#reject-102,430,Reject application,0,0,0,0,0
+Organiser,review#reject-102,740,Reject application,0,0,0,0,0
+Organiser,review#reject-102,768,Reject application,0,0,0,0,0
+Organiser,review#reject-102,820,Reject application,0,0,0,0,0
+Organiser,review#reject-102,1024,Reject application,0,0,0,0,0
+Organiser,review#reject-102,1280,Reject application,0,0,0,0,0
+Organiser,review#reject-102,1440,Reject application,0,0,0,0,0
+Organiser,payments,320,Payment management,0,0,0,0,0
+Organiser,payments,360,Payment management,0,0,0,0,0
+Organiser,payments,390,Payment management,0,0,0,0,0
+Organiser,payments,430,Payment management,0,0,0,0,0
+Organiser,payments,740,Payment management,0,0,0,0,0
+Organiser,payments,768,Payment management,0,0,0,0,0
+Organiser,payments,820,Payment management,0,0,0,0,0
+Organiser,payments,1024,Payment management,0,0,0,0,0
+Organiser,payments,1280,Payment management,0,0,0,0,0
+Organiser,payments,1440,Payment management,0,0,0,0,0
+Organiser,payments#record-104,320,Record payment,0,0,0,0,0
+Organiser,payments#record-104,360,Record payment,0,0,0,0,0
+Organiser,payments#record-104,390,Record payment,0,0,0,0,0
+Organiser,payments#record-104,430,Record payment,0,0,0,0,0
+Organiser,payments#record-104,740,Record payment,0,0,0,0,0
+Organiser,payments#record-104,768,Record payment,0,0,0,0,0
+Organiser,payments#record-104,820,Record payment,0,0,0,0,0
+Organiser,payments#record-104,1024,Record payment,0,0,0,0,0
+Organiser,payments#record-104,1280,Record payment,0,0,0,0,0
+Organiser,payments#record-104,1440,Record payment,0,0,0,0,0
+Organiser,payments#receipt-101,320,Payment receipt,0,0,0,0,0
+Organiser,payments#receipt-101,360,Payment receipt,0,0,0,0,0
+Organiser,payments#receipt-101,390,Payment receipt,0,0,0,0,0
+Organiser,payments#receipt-101,430,Payment receipt,0,0,0,0,0
+Organiser,payments#receipt-101,740,Payment receipt,0,0,0,0,0
+Organiser,payments#receipt-101,768,Payment receipt,0,0,0,0,0
+Organiser,payments#receipt-101,820,Payment receipt,0,0,0,0,0
+Organiser,payments#receipt-101,1024,Payment receipt,0,0,0,0,0
+Organiser,payments#receipt-101,1280,Payment receipt,0,0,0,0,0
+Organiser,payments#receipt-101,1440,Payment receipt,0,0,0,0,0
+Organiser,payments#reports,320,Market reports,0,0,0,0,0
+Organiser,payments#reports,360,Market reports,0,0,0,0,0
+Organiser,payments#reports,390,Market reports,0,0,0,0,0
+Organiser,payments#reports,430,Market reports,0,0,0,0,0
+Organiser,payments#reports,740,Market reports,0,0,0,0,0
+Organiser,payments#reports,768,Market reports,0,0,0,0,0
+Organiser,payments#reports,820,Market reports,0,0,0,0,0
+Organiser,payments#reports,1024,Market reports,0,0,0,0,0
+Organiser,payments#reports,1280,Market reports,0,0,0,0,0
+Organiser,payments#reports,1440,Market reports,0,0,0,0,0
+Admin,admin,320,Admin dashboard,0,0,0,0,0
+Admin,admin,360,Admin dashboard,0,0,0,0,0
+Admin,admin,390,Admin dashboard,0,0,0,0,0
+Admin,admin,430,Admin dashboard,0,0,0,0,0
+Admin,admin,740,Admin dashboard,0,0,0,0,0
+Admin,admin,768,Admin dashboard,0,0,0,0,0
+Admin,admin,820,Admin dashboard,0,0,0,0,0
+Admin,admin,1024,Admin dashboard,0,0,0,0,0
+Admin,admin,1280,Admin dashboard,0,0,0,0,0
+Admin,admin,1440,Admin dashboard,0,0,0,0,0
+Admin,admin#vendors,320,Vendors,0,0,0,0,0
+Admin,admin#vendors,360,Vendors,0,0,0,0,0
+Admin,admin#vendors,390,Vendors,0,0,0,0,0
+Admin,admin#vendors,430,Vendors,0,0,0,0,0
+Admin,admin#vendors,740,Vendors,0,0,0,0,0
+Admin,admin#vendors,768,Vendors,0,0,0,0,0
+Admin,admin#vendors,820,Vendors,0,0,0,0,0
+Admin,admin#vendors,1024,Vendors,0,0,0,0,0
+Admin,admin#vendors,1280,Vendors,0,0,0,0,0
+Admin,admin#vendors,1440,Vendors,0,0,0,0,0
+Admin,admin#organisers,320,Organisers,0,0,0,0,0
+Admin,admin#organisers,360,Organisers,0,0,0,0,0
+Admin,admin#organisers,390,Organisers,0,0,0,0,0
+Admin,admin#organisers,430,Organisers,0,0,0,0,0
+Admin,admin#organisers,740,Organisers,0,0,0,0,0
+Admin,admin#organisers,768,Organisers,0,0,0,0,0
+Admin,admin#organisers,820,Organisers,0,0,0,0,0
+Admin,admin#organisers,1024,Organisers,0,0,0,0,0
+Admin,admin#organisers,1280,Organisers,0,0,0,0,0
+Admin,admin#organisers,1440,Organisers,0,0,0,0,0
+Admin,admin#markets,320,All markets,0,0,0,0,0
+Admin,admin#markets,360,All markets,0,0,0,0,0
+Admin,admin#markets,390,All markets,0,0,0,0,0
+Admin,admin#markets,430,All markets,0,0,0,0,0
+Admin,admin#markets,740,All markets,0,0,0,0,0
+Admin,admin#markets,768,All markets,0,0,0,0,0
+Admin,admin#markets,820,All markets,0,0,0,0,0
+Admin,admin#markets,1024,All markets,0,0,0,0,0
+Admin,admin#markets,1280,All markets,0,0,0,0,0
+Admin,admin#markets,1440,All markets,0,0,0,0,0
+Admin,admin#verify-harbour,320,Verification request,0,0,0,0,0
+Admin,admin#verify-harbour,360,Verification request,0,0,0,0,0
+Admin,admin#verify-harbour,390,Verification request,0,0,0,0,0
+Admin,admin#verify-harbour,430,Verification request,0,0,0,0,0
+Admin,admin#verify-harbour,740,Verification request,0,0,0,0,0
+Admin,admin#verify-harbour,768,Verification request,0,0,0,0,0
+Admin,admin#verify-harbour,820,Verification request,0,0,0,0,0
+Admin,admin#verify-harbour,1024,Verification request,0,0,0,0,0
+Admin,admin#verify-harbour,1280,Verification request,0,0,0,0,0
+Admin,admin#verify-harbour,1440,Verification request,0,0,0,0,0
+Admin,platform,320,Complaints,0,0,0,0,0
+Admin,platform,360,Complaints,0,0,0,0,0
+Admin,platform,390,Complaints,0,0,0,0,0
+Admin,platform,430,Complaints,0,0,0,0,0
+Admin,platform,740,Complaints,0,0,0,0,0
+Admin,platform,768,Complaints,0,0,0,0,0
+Admin,platform,820,Complaints,0,0,0,0,0
+Admin,platform,1024,Complaints,0,0,0,0,0
+Admin,platform,1280,Complaints,0,0,0,0,0
+Admin,platform,1440,Complaints,0,0,0,0,0
+Admin,platform#case-101,320,Complaint details,0,0,0,0,0
+Admin,platform#case-101,360,Complaint details,0,0,0,0,0
+Admin,platform#case-101,390,Complaint details,0,0,0,0,0
+Admin,platform#case-101,430,Complaint details,0,0,0,0,0
+Admin,platform#case-101,740,Complaint details,0,0,0,0,0
+Admin,platform#case-101,768,Complaint details,0,0,0,0,0
+Admin,platform#case-101,820,Complaint details,0,0,0,0,0
+Admin,platform#case-101,1024,Complaint details,0,0,0,0,0
+Admin,platform#case-101,1280,Complaint details,0,0,0,0,0
+Admin,platform#case-101,1440,Complaint details,0,0,0,0,0
+Admin,platform#moderation,320,Market moderation,0,0,0,0,0
+Admin,platform#moderation,360,Market moderation,0,0,0,0,0
+Admin,platform#moderation,390,Market moderation,0,0,0,0,0
+Admin,platform#moderation,430,Market moderation,0,0,0,0,0
+Admin,platform#moderation,740,Market moderation,0,0,0,0,0
+Admin,platform#moderation,768,Market moderation,0,0,0,0,0
+Admin,platform#moderation,820,Market moderation,0,0,0,0,0
+Admin,platform#moderation,1024,Market moderation,0,0,0,0,0
+Admin,platform#moderation,1280,Market moderation,0,0,0,0,0
+Admin,platform#moderation,1440,Market moderation,0,0,0,0,0
+Admin,platform#settings,320,System settings,0,0,0,0,0
+Admin,platform#settings,360,System settings,0,0,0,0,0
+Admin,platform#settings,390,System settings,0,0,0,0,0
+Admin,platform#settings,430,System settings,0,0,0,0,0
+Admin,platform#settings,740,System settings,0,0,0,0,0
+Admin,platform#settings,768,System settings,0,0,0,0,0
+Admin,platform#settings,820,System settings,0,0,0,0,0
+Admin,platform#settings,1024,System settings,0,0,0,0,0
+Admin,platform#settings,1280,System settings,0,0,0,0,0
+Admin,platform#settings,1440,System settings,0,0,0,0,0
+Admin,platform#reports,320,Global reports,0,0,0,0,0
+Admin,platform#reports,360,Global reports,0,0,0,0,0
+Admin,platform#reports,390,Global reports,0,0,0,0,0
+Admin,platform#reports,430,Global reports,0,0,0,0,0
+Admin,platform#reports,740,Global reports,0,0,0,0,0
+Admin,platform#reports,768,Global reports,0,0,0,0,0
+Admin,platform#reports,820,Global reports,0,0,0,0,0
+Admin,platform#reports,1024,Global reports,0,0,0,0,0
+Admin,platform#reports,1280,Global reports,0,0,0,0,0
+Admin,platform#reports,1440,Global reports,0,0,0,0,0
+Admin,platform#activity,320,Activity log,0,0,0,0,0
+Admin,platform#activity,360,Activity log,0,0,0,0,0
+Admin,platform#activity,390,Activity log,0,0,0,0,0
+Admin,platform#activity,430,Activity log,0,0,0,0,0
+Admin,platform#activity,740,Activity log,0,0,0,0,0
+Admin,platform#activity,768,Activity log,0,0,0,0,0
+Admin,platform#activity,820,Activity log,0,0,0,0,0
+Admin,platform#activity,1024,Activity log,0,0,0,0,0
+Admin,platform#activity,1280,Activity log,0,0,0,0,0
+Admin,platform#activity,1440,Activity log,0,0,0,0,0

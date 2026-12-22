@@ -1,0 +1,26 @@
+
+.tools{display:grid;grid-template-columns:2fr 1.2fr 1fr;gap:14px;margin-bottom:26px}
+.tools>*{margin:0;background:white;padding:15px;border:1px solid #e3dfd7;min-width:0;width:100%;border-radius:14px;color:inherit;font:inherit}
+.entry{grid-template-columns:108px 2fr 1fr .8fr 150px}
+.entry .pill{text-align:center}
+.summary{padding:25px;background:#ffde92;border-radius:22px}
+.summary h2{font-size:28px;margin:22px 0}
+.summary p{color:#231e18;margin:16px 0 0}
+.split{grid-template-columns:36% minmax(0,1fr)}
+h1{margin-top:20px}
+.map{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 8px;margin:28px 0}
+.map button,.legend span:before{background:white;border:1px solid #dad6cd;color:#111;padding:18px 0;border-radius:12px}
+.map button[aria-pressed=true],.legend span:nth-child(2):before{background:#ffde92;border-color:#bf8618}
+.map button:disabled,.legend span:last-child:before{background:#e6e3dc;color:#635e56;cursor:default}
+.legend,.actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.legend{font-size:14px}
+.legend span:before{content:'';display:inline-block;vertical-align:middle;margin-right:4px;width:12px;height:12px;padding:0;border-radius:4px}
+.actions{margin-top:24px}
+.Rejected,.danger{color:#912d23;background:#fbe6e3}
+button.danger{background:#96261b;color:white}
+textarea{display:block;resize:vertical;border-radius:12px;border:1px solid #ccc;width:100%;min-height:150px;padding:14px;font:16px Inter,Arial,sans-serif}
+button:disabled{cursor:default;opacity:.6}
+.map button:disabled{opacity:1}
+footer{margin-top:32px;font-size:14px;color:#64615c}
+@media(max-width:940px){.entry{grid-template-columns:76px 1.8fr 1fr 1fr 120px;gap:10px}.entry img{width:76px}.entry .pill{padding:14px 8px}.entry h2{font-size:18px}}
+@media(max-width:800px){.entry{grid-template-columns:62px 1fr;gap:16px 12px}.entry img{width:62px;height:84px}.entry .pill{padding:13px 17px}.entry .pref{grid-column:1/-1}.tools{grid-template-columns:1fr 1fr;gap:10px}.tools input{grid-column:1/-1}.tools>*{font-size:14px;padding:14px 10px}.split{grid-template-columns:100%}.summary h2{margin:14px 0;font-size:23px}.summary p{margin-top:10px;font-size:14px}.top{flex-wrap:nowrap}.top a:last-child{font-size:14px}.legend{gap:8px;font-size:12px}.actions{gap:8px}.actions>*{font-size:14px;padding:14px}.brand{font-size:23px}}

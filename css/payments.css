@@ -1,0 +1,18 @@
+
+.stats div:first-child,.amount{background:#ffde92;border:0}
+.amount{padding:24px;border-radius:22px}.amount h2{font:600 38px Poppins,Arial,sans-serif}
+.tools{display:flex;gap:16px;margin:28px 0}
+select{width:100%;min-width:0;padding:15px;background:white;border-radius:14px;font:inherit;color:inherit;border:1px solid #e3dfd7}
+.entry{grid-template-columns:108px 2fr 1fr .8fr auto}.entry .pill{text-align:center}.price{font:600 23px Poppins,Arial,sans-serif}
+h1{font-size:40px}.split{grid-template-columns:35% minmax(0,1fr)}
+dd input{margin:0}dd select,dd input{padding:10px;font-size:15px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px}
+.actions button{padding:15px 19px}
+table{width:100%;text-align:right;border-collapse:collapse}
+td,th{padding:17px 0;border-bottom:1px solid #ebe8e4}th:first-child,td:first-child{text-align:left}th{font-weight:500;color:#595654}
+article+article{margin-top:22px}.bar{display:flex;overflow:hidden;border-radius:16px;height:16px;background:#eee;margin:22px 0}
+.legend{display:flex;gap:18px;flex-wrap:wrap}.legend span{border-left:6px solid;padding-left:10px}
+footer{margin-top:32px;font-size:14px;color:#64615c}
+@media(max-width:970px){.entry{grid-template-columns:76px 1.6fr 1fr .7fr auto;gap:10px}.entry img{width:76px}.entry h2{font-size:18px}.entry .pill{padding:13px 10px}}
+@media(max-width:800px){.entry{grid-template-columns:65px 1fr;gap:14px 12px}.entry img{height:92px;width:65px}.price{grid-column:1/-1;font-size:19px}.entry .pill{font-size:14px}.tools{gap:8px}select{padding:13px 8px;font-size:14px}.split{grid-template-columns:100%}h1{font-size:clamp(23px,7vw,31px)}.brand{font-size:22px}.top>a:last-child{font-size:14px}.stats div{padding:14px 8px}.split h2{font-size:22px}.amount h2{font-size:33px}table{font-size:13px}.legend{font-size:14px}.actions button{font-size:14px;padding:14px}.top{flex-wrap:wrap}nav{order:3;width:100%;justify-content:space-around}}
+@media print{header,footer,.actions,#notice,nav{display:none!important}body{background:white}article{break-inside:avoid}}

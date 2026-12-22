@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>StallFlow</title>
+<link rel="stylesheet" href="css/base.css">
+<header><div class="wrap top"><a href="index.html" class="brand">StallFlow</a>
+<a class="returnDash dark pill" href="#dashboard">Dashboard ↗</a><nav><a class="explore" href="markets.html">Markets</a><a href="#dashboard">Dashboard</a><a href="#profile">Vendor profile</a></nav>
+<div class="user"><a href="account.html#login" id="logout">Log out</a><span class="avatar"></span><strong class="business"></strong></div></div></header><link rel="stylesheet" href="css/vendor.css">
+<main class="wrap">
+<div id="notice" role="status"></div>
+<section id="tracking" hidden></section><section id="dashboard">
+<div><h1>Welcome, <span id="first"></span></h1><p><span class="business"></span>　/　Vendor dashboard</p></div>
+<a class="pill edit" href="#profile">Edit profile　↗</a>
+<div class="hero"><div><b>NEXT MARKET</b><h2><a style="font:inherit" href="markets.html#market-0">Riverside Night Market</a></h2>Sat 26 Dec　·　5:00 – 10:00 pm<br>Kuala Lumpur, Malaysia</div>
+<div class="art"><link rel="stylesheet" href="css/market-art.css">
+<script src="js/market-art.js"></script></div>
+<div class="ticket"><b>STALL NUMBER</b><strong>A02</strong><em>Payment received</em></div></div>
+<div class="stats"><div>Applications<strong>3</strong></div><div>Allocated<strong>1</strong></div><div>Pending<strong>2</strong></div></div>
+<article><h3>Recent applications　<a href="#tracking">View all →</a></h3><div id="rows"></div></article>
+</section>
+<section id="profile" hidden>
+<h1>Vendor profile</h1><p>Manage your contact and business details.</p>
+<div class="grid"><aside><span class="avatar"></span><div><h2 class="business"></h2><span id="person"></span></div><b>VENDOR</b></aside>
+<form><h3>Profile details</h3>
+<label>Full name<input name="full" required maxlength="70" autocomplete="name"></label>
+<label>Login phone (read-only)<input id="loginPhone" type="tel" readonly></label><label>Contact phone<input name="phone" required type="tel" maxlength="25" autocomplete="tel"></label>
+<label>Business name<input name="business" required maxlength="80" autocomplete="organization"></label>
+<label>Type of goods<input name="goods" required maxlength="100" placeholder="e.g. Bread and pastries"></label>
+<p>Used for your stall applications.</p>
+<button>Save changes</button> <a class="pill cancel" href="#dashboard">Cancel</a></form></div>
+</section><p class="support-links"><a class="pill dark" href="platform.html">My complaints →</a></p></main><script src="js/shared.js"></script><script src="js/session.js"></script><script src="js/catalog.js"></script><script src="js/vendor.js"></script><link rel="stylesheet" href="css/ui.css"><script data-page="vendor" src="js/ui.js"></script></html>

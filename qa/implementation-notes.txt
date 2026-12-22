@@ -1,0 +1,22 @@
+StallFlow | Phase D • frontend demo
+Run python3 -m http.server 8000 inside the extracted folder, then open http://localhost:8000/account.html. Use localhost or HTTPS for Web Crypto. Use only fictional test information. The standalone HTML is for a quick preview and resets on refresh. The source uses sessionStorage per tab. Sample events use real calendar dates and will expire. Create a future event with the Organiser demo to test later.
+
+Phase C source guide
+Keep the nine HTML entry points in the root directory. Existing URLs and session keys remain unchanged.
+css/base.css supplies the shared panel layout. Page styles use the HTML filename. css/ui.css handles shared interaction and responsive rules.
+js/shared.js contains the DOM helper, session storage adapter and dashboard metrics. js/session.js handles demo accounts and role navigation. js/catalog.js handles market dates, availability and application data.
+js/market-art.js and css/market-art.css supply the animated market illustration. assets/ contains market covers.
+The page script runs after its dependencies. js/ui.js runs last to attach common interactions.
+For backend integration, replace demo session and catalogue operations with authenticated server requests. Keep server-side authorization independent of UI visibility.
+
+Phase A operating rules
+• Each event uses an IANA time zone. Dates are inclusive. Daily hours end on the same calendar day. The default application cutoff is the final closing minute, with an optional earlier local deadline. An earlier intake cutoff still allows review of existing applications until final closing.
+• Completed events disappear from discovery. Existing records remain accessible through application history. Submission and assignment check the clock again when confirmed.
+• Name, location, time zone, dates, daily hours and fee are locked from the first application. Create a new market for a new schedule. No automatic transfer of bookings.
+• Filter dates use calendar months, including intermediate months and year boundaries.
+• Contact phone is editable. Login phone is displayed separately and kept unchanged.
+• Seat numbering uses four positions per row. The sample SF-101 retains its previous A12 code beside its corrected A02 position.
+• These are frontend checks only. The backend must enforce deadlines, ownership, immutability and transaction rules with authoritative time and storage. Do not deploy demo role shortcuts to production.
+• Existing posters and animated artwork are references from Popgo and XALT. Confirm usage rights or replace before launch.
+
+See qa/README.txt for test results, remaining device checks and instructions.

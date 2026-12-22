@@ -1,0 +1,221 @@
+/* Shared interaction patterns for StallFlow */
+:root{--ink:#0c0b09;--amber:#ffde92;--paper:#f8f7f4;--line:#e2ded5;--error:#902916;--error-bg:#fff0eb;--focus:#125b82}
+html{scroll-padding-block:16px}
+body{overflow-wrap:anywhere}
+body :is(a,button,input,select,textarea,summary):focus-visible{outline:3px solid var(--focus);outline-offset:3px;box-shadow:0 0 0 3px white}
+body :is(button,a,input,select,textarea,summary){touch-action:manipulation;scroll-margin-block:16px}
+body :is(button,.pill,.btn,nav a,.switch,.forgot,.home,.top a,footer a,.back-link){min-height:44px;line-height:1.3}
+body :is(.pill,.btn,nav a,.switch,.forgot,.home,.top a,footer a,.back-link){display:inline-flex;align-items:center;justify-content:center;text-align:center}
+body :is(input:not([type=file]),select,textarea){font-size:16px;max-width:100%}
+body :is(input,select,textarea)[aria-invalid=true]{border-color:var(--error);box-shadow:inset 0 0 0 1px var(--error)}
+body :is(input,textarea):read-only:not([type=file]){background:#f4f3ef;color:#5a554d}
+body button:disabled{cursor:not-allowed}
+body .field-error{display:block;color:var(--error);font:500 14px/1.45 Inter,Arial,sans-serif;margin:7px 0 10px}
+body .field:has(+.field-error){margin-bottom:2px}
+body #notice:not(:empty),body output[role=status]:not(:empty){border-radius:14px;padding:14px 16px;background:#e3f6ed;color:#09553f;border:1px solid #b9dfcf;line-height:1.5}
+body #notice[data-kind=error]:not(:empty),body output[data-kind=error]:not(:empty){background:var(--error-bg);color:var(--error);border-color:#eab8ab}
+body #notice[data-kind=info]:not(:empty),body output[data-kind=info]:not(:empty){background:#fff3cf;color:#583a00;border-color:#ead7a1}
+.skip-link{position:fixed;top:10px;left:10px;transform:translateY(-180%);padding:14px 20px;background:var(--ink);color:white;border-radius:24px;z-index:99}
+.skip-link:focus{transform:none}
+body h1[tabindex="-1"]:focus,body h2[tabindex="-1"]:focus{outline:none}
+body button[aria-busy=true]{cursor:progress;opacity:.75}
+body .back-link{gap:6px;text-align:left;justify-content:start}
+body .wrap.top{gap:16px;padding-block:14px}
+body .wrap.top .brand{font:normal 31px/1.1 'Chelsea Market',Arial,sans-serif;letter-spacing:-.04em;white-space:nowrap}
+body .top nav{gap:4px}
+body .top nav a{padding:10px 16px;font-size:15px}
+body .top nav a[aria-current=page]{background:var(--amber)}
+body .top a[data-return]{padding:10px 16px;border-radius:28px;background:var(--paper);font-size:14px}
+body main.wrap{padding-block:40px 72px}
+body .tag,.row .tag{display:inline-flex;align-items:center;justify-content:center;line-height:1.35;text-align:center;padding:7px 13px}
+body .stats>div,.numbers>*{min-width:0}
+body .stats>div{line-height:1.35}
+body .stats strong{margin-top:5px}
+body .entry,body .card{transition:border-color .18s,box-shadow .18s,transform .18s}
+body .page-title-link{display:inline-flex;align-items:center;min-height:44px}
+body .row strong a{display:inline-flex;align-items:center;min-height:40px}
+body .empty{background:var(--paper);padding:20px;border-radius:16px;line-height:1.6}
+body .support-links{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-block:26px}
+body .support-links a{background:white;border:1px solid var(--line);color:var(--ink)}
+body .section a{display:inline-flex;align-items:center;min-height:44px}
+body .feedback-link{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+body .hero .ticket{min-width:180px}
+body .result a{margin:3px 0}
+body .result a:not(.dark){background:#fff6e4}
+body .legend{display:flex;flex-wrap:wrap;gap:14px}
+body .legend span[style]{padding-left:8px;border-left:5px solid}
+body .tabs button{border:1px solid var(--line)}
+body .tabs button[aria-pressed=true]{border-color:#dba849}
+body :is(#map,.map) button[aria-pressed=true]{box-shadow:inset 0 0 0 2px #724915}
+body :is(#map,.map) button:disabled{background:repeating-linear-gradient(135deg,#e7e5df 0 5px,#f1efe9 5px 10px);color:#59564e}
+body .actions button,body .actions .pill{min-height:46px}
+body .menu-toggle{display:none}
+body[data-page=index] nav{gap:18px}
+body[data-page=index] .buttons{gap:16px;flex-wrap:wrap}
+body[data-page=index] .buttons a{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;min-height:50px}
+body[data-page=index] .buttons a:last-child{border:1px solid #bc8e40;border-radius:40px;padding:13px 18px}
+body[data-page=index] .row a,body[data-page=index] summary{min-height:44px;align-items:center;cursor:pointer}
+body[data-page=index] .row a{display:inline-flex;white-space:nowrap;font-weight:600}
+body[data-page=index] .pic{margin-bottom:14px}
+body[data-page=index] #markets section{border:1px solid var(--line);border-radius:22px;padding:12px;min-width:0}
+body[data-page=index] #markets section a{display:flex!important;flex-direction:column;height:100%}
+body[data-page=index] #markets section p:last-child{align-self:start;background:var(--amber);color:var(--ink);font-size:14px;font-weight:600;padding:12px 18px;border-radius:24px;margin-top:auto}
+body[data-page=index] #markets section p:first-of-type{margin-bottom:20px}
+body[data-page=account] nav a{line-height:1.3}
+body[data-page=account] .home{top:48px}
+body[data-page=account] .switch{display:flex;width:fit-content;margin:14px auto}
+body[data-page=account] .forgot{display:flex;justify-content:flex-end;margin:-10px 0 8px auto;width:fit-content}
+body[data-page=account] .demos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+body[data-page=account] .demos button{padding:12px 6px;background:white;border:1px solid #d8d4ca;font-size:14px;border-radius:14px;min-height:48px}
+body[data-page=account] .demo-box{border-top:1px solid var(--line);margin-top:28px;padding-top:20px}
+body[data-page=account] .demo-box h3{margin:0 0 14px}
+body[data-page=account] .demo-box small{font-size:14px}
+body[data-page=account] .field .toggle{min-width:60px}
+body[data-page=account] .choice{min-height:114px}
+body[data-page=organiser] .market .controls{display:grid;grid-template-columns:auto auto auto auto;align-items:center;gap:8px}
+body[data-page=organiser] .controls :is(.pill,button){padding:11px 15px;font-size:14px;line-height:1.3}
+body[data-page=organiser] .market .controls button:disabled{background:#eeeae2;color:#675f54}
+body[data-page=organiser] .head .controls{gap:10px}
+body[data-page=organiser] .market h2{line-height:1.3}
+body[data-page=organiser] .market>p{grid-column:1/-1}
+body[data-page=organiser] .market .capacity{min-width:0}
+body[data-page=organiser] .coverBlock{gap:14px}
+body[data-page=organiser] .coverBlock label{flex:1 1 235px}
+body[data-page=organiser] .coverBlock label input::file-selector-button{font:600 14px Inter,Arial,sans-serif;border:0;padding:12px;background:#f4f3ef;border-radius:24px}
+body[data-page=organiser] .coverBlock #upload{height:auto}
+body[data-page=organiser] .fields label{min-width:0}
+body[data-page=organiser] .fields input:disabled,body[data-page=organiser] .fields select:disabled{opacity:1;background:#f4f3ef;color:#5b544c}
+body[data-page=platform] nav{gap:8px;justify-content:flex-start;flex-wrap:wrap}
+body[data-page=platform] nav a{min-height:44px}
+@media(hover:hover){
+ body .top nav a:not([aria-current]):hover,body[data-page=account] .demos button:hover{background:#fff0cd;color:var(--ink);opacity:1}
+ body .card:hover,body .entry:hover{border-color:#d5b36f;box-shadow:0 6px 16px #4124000d;opacity:1}
+ body[data-page=index] .buttons a:last-child:hover{background:#ffedc7}
+}
+@media(max-width:1100px){
+ body[data-page=index] .buttons{flex-direction:column;align-items:stretch;max-width:330px;gap:10px}
+ body[data-page=index] nav .links{gap:16px}
+ body .top nav a{padding-inline:11px;font-size:14px}
+ body[data-page=organiser] .market .controls{grid-column:1/-1;grid-template-columns:1fr auto auto auto;border-top:1px solid var(--line);padding-top:14px}
+ body[data-page=organiser] .market .controls .tag{justify-self:start}
+}
+@media(max-width:850px){
+ body[data-page=account] .home{top:18px}
+ body[data-page=index] nav#start{height:auto;padding-block:12px;flex-wrap:wrap;gap:6px;justify-content:space-between}
+ body[data-page=index] nav#start .links:last-child{gap:10px}
+ body[data-page=index] nav#start .links:last-child a{padding:10px 12px}
+ body[data-page=index] nav#start .links:last-child a:first-child{padding-inline:3px}
+ body[data-page=index] .menu-toggle{display:inline-grid;place-items:center;min-width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:white;color:var(--ink);padding:0;cursor:pointer}
+ body[data-page=index] #mainMenu{display:none;order:5;width:100%;border-top:1px solid var(--line);margin-top:6px;gap:4px}
+ body[data-page=index] #mainMenu[data-open]{display:grid;grid-template-columns:1fr 1fr}
+ body[data-page=index] #mainMenu a:first-child{display:none}
+ body[data-page=index] #mainMenu a{font-size:14px}
+ body[data-page=index] .buttons{flex-direction:row;max-width:none;margin-top:24px}
+ body[data-page=index] .buttons a{flex:1}
+ body[data-page=index] .row{gap:10px;flex-wrap:wrap}
+ body[data-page=index] main{padding:32px 0 20px;gap:20px}
+ body[data-page=index] h1{margin:18px 0}
+ body[data-page=index] article{padding:36px 0}
+ body[data-page=index] #markets .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+ body[data-page=index] nav b{font-size:25px}
+ body .wrap.top{flex-wrap:wrap;min-height:72px;padding-block:12px;gap:8px}
+ body .wrap.top .brand{font-size:26px}
+ body .wrap.top nav{order:3;width:100%;gap:4px;justify-content:space-evenly}
+ body .wrap.top nav a{flex:1;padding:11px 6px;white-space:nowrap}
+ body main.wrap{padding-block:26px 52px}
+ body .top a[data-return]{font-size:14px;padding-inline:13px}
+ body .top .user{gap:12px}
+ body .top .user strong{display:none}
+ body .entry h2{line-height:1.3}
+ body .hero .ticket{min-width:0}
+}
+@media(max-width:600px){
+ body[data-page=index] .buttons{flex-direction:column;width:100%}
+ body[data-page=index] #markets .grid{grid-template-columns:minmax(0,1fr)}
+ body[data-page=index] #markets .row h2{font-size:clamp(22px,5.6vw,29px)}
+ body[data-page=index] #markets .row a{font-size:14px}
+ body[data-page=index] #markets .grid{margin-top:16px}
+ body main.wrap h1{font-size:clamp(26px,7.2vw,32px)}
+ body .stats{gap:8px}
+ body .stats div{padding:14px 9px;font-size:13px;border-radius:15px}
+ body .stats strong{font-size:27px}
+ body .hero{gap:10px}
+ body .ticket{padding:12px}
+ body .hero .ticket em{line-height:1.4}
+ body .hero .ticket b{letter-spacing:0}
+ body .wrap.top nav a{font-size:13px}
+ body .tag,.row .tag{font-size:12px;padding:7px 11px}
+ body .entry{padding:14px}
+ body .entry small{font-size:13px}
+ body .row strong a{min-height:32px;font-size:15px}
+ body .row{padding:14px 0}
+ body .tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ body .tabs button{font-size:14px;white-space:normal}
+ body .actions{gap:10px}
+ body .actions :is(button,.pill){text-align:center;padding:12px 14px}
+ body[data-page=organiser] .market{padding:16px;gap:12px}
+ body[data-page=organiser] .market .controls{grid-template-columns:1fr 1fr;gap:9px}
+ body[data-page=organiser] .market .controls .tag{justify-self:center}
+ body[data-page=organiser] .market .controls :is(.pill,button){font-size:14px;padding:10px 6px;white-space:normal}
+ body[data-page=organiser] .head .controls{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+ body[data-page=organiser] .head .controls a{padding-inline:6px;font-size:14px;white-space:normal}
+ body[data-page=organiser] #cells small{font-size:11px}
+ body[data-page=organiser] .tools{display:grid;grid-template-columns:1fr 1fr}
+ body[data-page=organiser] .tools select{width:100%}
+ body[data-page=platform] nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:24px}
+ body[data-page=platform] nav a{font-size:13px;padding-inline:3px}
+ body .tools,.filters{min-width:0}
+ body[data-page=admin] .filters{padding-inline:12px}
+ body[data-page=admin] .filters input{border-radius:0}
+ body[data-page=admin] .numbers>*{padding:16px}
+ body[data-page=admin] .person .actions{gap:8px}
+ body[data-page=admin] .person .actions :is(button,.pill){padding-inline:14px}
+ body[data-page=vendor] #dashboard article h3{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;font-size:19px;line-height:1.35}
+ body[data-page=vendor] #dashboard article h3 a{font-size:14px;min-height:42px;display:inline-flex;align-items:center;letter-spacing:normal}
+ body[data-page=vendor] .support-links{margin:14px 0}
+ body[data-page=vendor] .result a{display:flex}
+}
+@media(max-width:460px){
+ body[data-page=index] nav#start{width:92%;gap:4px}
+ body[data-page=index] nav#start .links:last-child{gap:6px}
+ body[data-page=index] nav#start .links:last-child a{font-size:13px;padding-inline:10px}
+ body[data-page=index] nav b{font-size:clamp(20px,5.8vw,24px)}
+ body[data-page=index] .menu-toggle{border:0}
+ body[data-page=index] .row{gap:3px}
+ body[data-page=index] #markets .row a{font-size:13px}
+ body[data-page=index] #markets .row h2{font-size:22px}
+ body[data-page=index] main h1{font-size:clamp(36px,9vw,42px)}
+ body[data-page=organiser] .top nav,body[data-page=admin] .top nav{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+ body[data-page=organiser] .top nav a,body[data-page=admin] .top nav a{background:#f8f7f4}
+ body[data-page=organiser] .top nav a[aria-current],body[data-page=admin] .top nav a[aria-current]{background:var(--amber)}
+ body .tools:has(input),body[data-page=organiser] .tools,body[data-page=admin] .filters,body[data-page=markets] .filters{display:grid;grid-template-columns:100%}
+ body .tools:has(input)>*,body[data-page=admin] .filters>*,body[data-page=markets] .filters>*{grid-column:1;width:100%;max-width:none}
+ body[data-page=admin] .filters select{border-top:1px solid var(--line);border-radius:0}
+ body[data-page=account] .demos button{font-size:13px;line-height:1.4}
+ body[data-page=vendor] .hero{padding:15px}
+ body .tools select,body[data-page=platform] .tools select{font-size:16px}
+ body[data-page=platform] .stats div{font-size:12px}
+ body[data-page=payments] .tools{display:grid;grid-template-columns:1fr}
+ body[data-page=organiser] .market .controls{display:grid;grid-template-columns:1fr 1fr}
+ body[data-page=organiser] .market .controls .tag{grid-column:1/-1;justify-self:start}
+ body[data-page=organiser] .market .controls button{grid-column:1/-1}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto!important}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ body .card:hover,body section:hover img{transform:none}
+}
+@media print{.skip-link,.menu-toggle,.support-links{display:none!important}}
+body[data-page=vendor] #dashboard article h3 a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:380px){
+ body[data-page=vendor] .stats{grid-template-columns:1.2fr 1fr 1fr;gap:6px}
+ body[data-page=vendor] .stats div{padding-inline:5px;font-size:12px;text-align:center}
+}
+body[data-page=admin] a[href="#markets"]:not(nav a),body[data-page=platform] a[href^="#case-"]{display:inline-flex;align-items:center;min-height:44px;max-width:100%;overflow-wrap:anywhere}
+/* Keep inactive controls hidden even when layout rules set display. */
+[hidden]:not([hidden="until-found"]){display:none!important}
+
+/* Display the complete 4:3 event artwork, including the date and time. */
+body :is(#cards .card, #detail .layout, .person, .row, .entry, .market) img:not([src^="data:image/svg"]),body #coverPreview{
+  height:auto; aspect-ratio:4/3; object-fit:contain; align-self:center;
+}
